@@ -1,0 +1,189 @@
+{
+  "dump_sha256": "18d4ea442bebcc2f3d0fac5c35d8a858467d58631569ac34638525ef83ad06fb",
+  "instruction_sites": [
+    {
+      "name": "magazine read",
+      "va": "0x47f940",
+      "rva": "0x7f940",
+      "bytes": "8b86640300008b48148b09"
+    },
+    {
+      "name": "health read",
+      "va": "0x47fb09",
+      "rva": "0x7fb09",
+      "bytes": "8b8eec000000"
+    },
+    {
+      "name": "armour read",
+      "va": "0x47fb4e",
+      "rva": "0x7fb4e",
+      "bytes": "8b8ef0000000"
+    },
+    {
+      "name": "weapon deselectable bool",
+      "va": "0x4c8830",
+      "rva": "0xc8830",
+      "bytes": "837920000f94c0c3"
+    },
+    {
+      "name": "base weapon busy bool false stub",
+      "va": "0x41b290",
+      "rva": "0x1b290",
+      "bytes": "32c0c3"
+    },
+    {
+      "name": "base dynrecoil field read",
+      "va": "0x4c8861",
+      "rva": "0xc8861",
+      "bytes": "8b410c0fbf4054"
+    },
+    {
+      "name": "damage read",
+      "va": "0x4c954b",
+      "rva": "0xc954b",
+      "bytes": "0fbf784a"
+    },
+    {
+      "name": "magazine decrement",
+      "va": "0x4c7e5a",
+      "rva": "0xc7e5a",
+      "bytes": "8b4614ff08"
+    },
+    {
+      "name": "automatic-fire field check",
+      "va": "0x4c7311",
+      "rva": "0xc7311",
+      "bytes": "80786600"
+    },
+    {
+      "name": "recoil increase read",
+      "va": "0x4c8e08",
+      "rva": "0xc8e08",
+      "bytes": "0fbf435c"
+    },
+    {
+      "name": "recoil base read",
+      "va": "0x4c8e15",
+      "rva": "0xc8e15",
+      "bytes": "0fbf435e"
+    },
+    {
+      "name": "maximum recoil read",
+      "va": "0x4c8e24",
+      "rva": "0xc8e24",
+      "bytes": "0fbf4360"
+    },
+    {
+      "name": "local player pointer read",
+      "va": "0x47f8cf",
+      "rva": "0x7f8cf",
+      "bytes": "8b1d00ac5800"
+    },
+    {
+      "name": "definition table stride",
+      "va": "0x4c7419",
+      "rva": "0xc7419",
+      "bytes": "6bc668"
+    },
+    {
+      "name": "definition table base",
+      "va": "0x4c742f",
+      "rva": "0xc742f",
+      "bytes": "05c0bc5600"
+    }
+  ],
+  "weapon_baselines": [
+    {
+      "type": 0,
+      "model": "knife",
+      "definition_va": "0x56bcc0",
+      "damage": 50,
+      "recoil": 1,
+      "automatic": false
+    },
+    {
+      "type": 1,
+      "model": "pistol",
+      "definition_va": "0x56bd28",
+      "damage": 18,
+      "recoil": 10,
+      "automatic": false
+    },
+    {
+      "type": 2,
+      "model": "carbine",
+      "definition_va": "0x56bd90",
+      "damage": 60,
+      "recoil": 60,
+      "automatic": false
+    },
+    {
+      "type": 3,
+      "model": "shotgun",
+      "definition_va": "0x56bdf8",
+      "damage": 1,
+      "recoil": 35,
+      "automatic": false
+    },
+    {
+      "type": 4,
+      "model": "subgun",
+      "definition_va": "0x56be60",
+      "damage": 16,
+      "recoil": 15,
+      "automatic": true
+    },
+    {
+      "type": 5,
+      "model": "sniper",
+      "definition_va": "0x56bec8",
+      "damage": 82,
+      "recoil": 50,
+      "automatic": false
+    },
+    {
+      "type": 6,
+      "model": "assault",
+      "definition_va": "0x56bf30",
+      "damage": 22,
+      "recoil": 30,
+      "automatic": true
+    },
+    {
+      "type": 7,
+      "model": "grenade",
+      "definition_va": "0x56bf98",
+      "damage": 200,
+      "recoil": 1,
+      "automatic": false
+    },
+    {
+      "type": 8,
+      "model": "pistol",
+      "definition_va": "0x56c000",
+      "damage": 18,
+      "recoil": 10,
+      "automatic": true
+    }
+  ],
+  "vtable_checks": [
+    {
+      "va": "0x555518",
+      "dynrecoil_slot": 2,
+      "busy_slot": 9,
+      "deselectable_slot": 13
+    },
+    {
+      "va": "0x5554b8",
+      "dynrecoil_slot": 2,
+      "busy_slot": 9,
+      "deselectable_slot": 13
+    },
+    {
+      "va": "0x5555f0",
+      "dynrecoil_slot": 2,
+      "busy_slot": 9,
+      "deselectable_slot": 13
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "name": "LocalPlayer",
+    "reference_va": "0x47f8cf",
+    "reference_rva": "0x7f8cf",
+    "pattern": "8B 1D ? ? ? ? 56 8B 08 85 C9 79 04 8B F3 EB",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 4,
+    "kind": "absolute"
+  },
+  {
+    "name": "GunTable",
+    "reference_va": "0x4c7419",
+    "reference_rva": "0xc7419",
+    "pattern": "6B C6 68 89 71 04 89 51 08 C7 41 20 00 00 00 00",
+    "unique_matches": 1,
+    "operand_offset": 23,
+    "operand_width": 4,
+    "kind": "absolute"
+  },
+  {
+    "name": "Health",
+    "reference_va": "0x47fb09",
+    "reference_rva": "0x7fb09",
+    "pattern": "8B 8E EC 00 00 00 E8 8C 6D 05 00 5E 5B 5F 81 C4",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 4,
+    "kind": "member"
+  },
+  {
+    "name": "Armour",
+    "reference_va": "0x47fb4e",
+    "reference_rva": "0x7fb4e",
+    "pattern": "8B 8E F0 00 00 00 E8 47 6D 05 00 5E 5B 5F 81 C4",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 4,
+    "kind": "member"
+  },
+  {
+    "name": "PlayerState",
+    "reference_va": "0x4c884b",
+    "reference_rva": "0xc884b",
+    "pattern": "80 78 76 00 75 0C 83 B8 10 03 00 00 00 75 03 B0",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "CurrentWeapon",
+    "reference_va": "0x47f940",
+    "reference_rva": "0x7f940",
+    "pattern": "8B 86 64 03 00 00 8B 48 14 8B 09 E8 50 6F 05 00",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 4,
+    "kind": "member"
+  },
+  {
+    "name": "WeaponType",
+    "reference_va": "0x4c7111",
+    "reference_rva": "0xc7111",
+    "pattern": "8B 41 04 8B 0D ? ? ? ? 2B 8A EC 01 00 00 8B 84 82 4C 01 00 00 3B C6 BA 14 01 00 00 0F 4C F0",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "WeaponOwner",
+    "reference_va": "0x4c9100",
+    "reference_rva": "0xc9100",
+    "pattern": "8B 51 08 56 8B 8A 64 03 00 00 8B 41 0C 0F BF 70 48 8B 41 04 8B 0D ? ? ? ? 2B 8A EC 01 00 00 8B 84 82 4C 01 00 00 3B C6 0F 4C F0 3B CE 5E 0F",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "WeaponDefinition",
+    "reference_va": "0x4c8861",
+    "reference_rva": "0xc8861",
+    "pattern": "8B 41 0C 0F BF 40 54 89 04 24 DB 04 24 59 C3 8B",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Magazine",
+    "reference_va": "0x47f946",
+    "reference_rva": "0x7f946",
+    "pattern": "8B 48 14 8B 09 E8 50 6F 05 00 5E 5B 5F 81 C4 04",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Reserve",
+    "reference_va": "0x47f990",
+    "reference_rva": "0x7f990",
+    "pattern": "8B 48 10 8B 09 E8 06 6F 05 00 5E 5B 5F 81 C4 04",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "ReloadTime",
+    "reference_va": "0x42598b",
+    "reference_rva": "0x2598b",
+    "pattern": "0F BF 40 46 66 0F 6E C0 8B 41 18 0F 5B C0 8B 00",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "AttackDelay",
+    "reference_va": "0x4c910d",
+    "reference_rva": "0xc910d",
+    "pattern": "0F BF 70 48 8B 41 04 8B 0D ? ? ? ? 2B 8A EC 01 00 00 8B 84 82 4C 01 00 00 3B C6 0F 4C F0 3B",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Damage",
+    "reference_va": "0x4c954b",
+    "reference_rva": "0xc954b",
+    "pattern": "0F BF 78 4A 33 C0 83 7E 04 03 89 44 24 58 89 44",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Spread",
+    "reference_va": "0x4c8873",
+    "reference_rva": "0xc8873",
+    "pattern": "0F BF 40 52 C3 CC CC CC CC CC CC CC CC 80 3D BD",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Recoil",
+    "reference_va": "0x4c8864",
+    "reference_rva": "0xc8864",
+    "pattern": "0F BF 40 54 89 04 24 DB 04 24 59 C3 8B 41 0C 0F",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "ModelRotation",
+    "reference_va": "0x425ad6",
+    "reference_rva": "0x25ad6",
+    "pattern": "0F B7 48 58 66 85 C9 75 06 66 39 48 5A 74 3A 0F",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "ModelKickback",
+    "reference_va": "0x425b01",
+    "reference_rva": "0x25b01",
+    "pattern": "0F BF 40 5A 66 0F 6E D8 0F 5B DB F3 0F 59 5E 04",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "RecoilIncrease",
+    "reference_va": "0x4c8e08",
+    "reference_rva": "0xc8e08",
+    "pattern": "0F BF 43 5C F3 0F 2A 57 1C F3 0F 2A C0 0F BF 43",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "RecoilBase",
+    "reference_va": "0x4c8e15",
+    "reference_rva": "0xc8e15",
+    "pattern": "0F BF 43 5E F3 0F 5E D0 0F 57 C0 F3 0F 2A C0 0F",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "MaxRecoil",
+    "reference_va": "0x4c8e24",
+    "reference_rva": "0xc8e24",
+    "pattern": "0F BF 43 60 F3 0F 59 D2 F3 0F 59 05 ? ? ? ?",
+    "unique_matches": 1,
+    "operand_offset": 3,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "Automatic",
+    "reference_va": "0x4c7311",
+    "reference_rva": "0xc7311",
+    "pattern": "80 78 66 00 75 0A 8B 46 08 C6 80 04 02 00 00 00",
+    "unique_matches": 1,
+    "operand_offset": 2,
+    "operand_width": 1,
+    "kind": "member"
+  },
+  {
+    "name": "CanSwitch",
+    "reference_va": "0x4c8830",
+    "reference_rva": "0xc8830",
+    "pattern": "83 79 20 00 0F 94 C0 C3 CC CC CC CC CC CC CC CC",
+    "unique_matches": 1,
+    "operand_offset": 0,
+    "operand_width": 0,
+    "kind": "function"
+  },
+  {
+    "name": "Busy",
+    "reference_va": "0x41b290",
+    "reference_rva": "0x1b290",
+    "pattern": "32 C0 C3 CC CC CC CC CC CC CC CC CC CC CC CC CC 56 8B F1 8B",
+    "unique_matches": 1,
+    "operand_offset": 0,
+    "operand_width": 0,
+    "kind": "function"
+  },
+  {
+    "name": "DynRecoil",
+    "reference_va": "0x4c8860",
+    "reference_rva": "0xc8860",
+    "pattern": "51 8B 41 0C 0F BF 40 54 89 04 24 DB 04 24 59 C3",
+    "unique_matches": 1,
+    "operand_offset": 0,
+    "operand_width": 0,
+    "kind": "function"
+  },
+  {
+    "name": "DamageRead",
+    "reference_va": "0x4c954b",
+    "reference_rva": "0xc954b",
+    "pattern": "0F BF 78 4A 33 C0 83 7E 04 03 89 44 24 58 89 44",
+    "unique_matches": 1,
+    "operand_offset": 0,
+    "operand_width": 0,
+    "kind": "function"
+  }
+]

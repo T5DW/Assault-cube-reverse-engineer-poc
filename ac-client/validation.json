@@ -1,0 +1,17 @@
+{
+  "language": "C++17 plus x86 assembly",
+  "architecture": "PE32 i386",
+  "compile": "Passed -Wall -Wextra -Werror",
+  "named_exports": 368,
+  "game_OpenGL_imports_covered": 76,
+  "signatures_unique_and_operands_checked": 26,
+  "tests": [
+    "Native C++17 settings parser: passed",
+    "Native C++17 utilhook wildcard matcher and rejected null writes: passed",
+    "Actual C++ matcher scans against dump: 26/26 passed",
+    "Source signature definitions checked against manifest: passed"
+  ],
+  "Windows_memory_write_test": "Source included; not executed here.",
+  "in_game_test": "Not run: Windows/game runtime unavailable.",
+  "dll_sha256": "021286af5d16e9f0c46571218642e5ee14098880af2930a59b12e0eec4987019"
+}
